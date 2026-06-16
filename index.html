@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="th">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="theme-color" content="#0f766e">
+  <meta name="description" content="พัสดุการ์ด ระบบใบคุมพัสดุและสติ๊กเกอร์ QR Code">
+  <title>พัสดุการ์ด</title>
+  <link rel="manifest" href="./manifest.webmanifest">
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+  <div id="app-shell">
+    <iframe id="gasFrame" title="พัสดุการ์ด"></iframe>
+
+    <div id="offlinePanel" class="hidden">
+      <div class="offline-card">
+        <div class="offline-icon">📦</div>
+        <h1>พัสดุการ์ด</h1>
+        <p>ไม่สามารถโหลดระบบจาก Google Apps Script ได้ในขณะนี้</p>
+        <button id="retryBtn">ลองโหลดใหม่</button>
+        <button id="openDirectBtn">เปิด GAS โดยตรง</button>
+      </div>
+    </div>
+
+    <div class="floating-tools" aria-label="PWA tools">
+      <button id="installBtn" class="tool-btn hidden" title="ติดตั้งแอป">⬇</button>
+      <button id="reloadBtn" class="tool-btn" title="โหลดใหม่">↻</button>
+      <button id="openBtn" class="tool-btn" title="เปิด GAS โดยตรง">↗</button>
+    </div>
+  </div>
+
+  <script src="./config.js"></script>
+  <script src="./app.js"></script>
+</body>
+</html>
